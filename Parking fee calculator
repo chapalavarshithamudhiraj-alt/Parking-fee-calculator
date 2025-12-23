@@ -1,0 +1,9 @@
+#include <stdio.h>
+int main() {
+    int hours;
+    printf("Enter parking hours: ");
+    scanf("%d", &hours);
+
+    printf("Parking fee = %d", hours * 20);
+    return 0;
+}
